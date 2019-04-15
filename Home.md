@@ -19,8 +19,14 @@ Gitとは何か、まずはGitを扱ったことのある誰もが1度は読ん�
 
 # 2. GitとGitHubの違い
 Gitについてある程度分かったところで、GitとGithubの違いについて、です。
+下のサイトを見てください。GitとGitHubについて、詳しく書いてあります。｢あぁ、今見てるサイトね｣ってなればOKです。
+
+[いまさら聞けないGitとGitHubの違いって何？](https://www.i3design.jp/in-pocket/3111)
+
+このGitHubを使って、cloneやpushなどのリモートリポジトリに対しての操作を行うことになります。
 
 # 3. Gitを使ってみよう
+Gitを使うには通常コマンドを使う必要があるのですが、ここでは、｢Sorce｣
 sorcetreeの使い方
 
 # 4. GitHubを使ってみよう
